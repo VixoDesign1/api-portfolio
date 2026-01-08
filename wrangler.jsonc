@@ -1,0 +1,32 @@
+{
+  "name": "api-portfolio",
+  "main": "src/worker.js",
+  "workers_dev": true,
+  "preview_urls": false,
+  "compatibility_date": "2025-12-25",
+  "vars": {
+    "BUCKET": "vix-storage",
+    "ENDPOINT": "https://s3.ir-thr-at1.arvanstorage.ir"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "vix-db",
+      "database_id": "5f7ed902-8b3b-4b3c-bfd9-ec26ae5eb50a"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "ORIGINS_KV",
+      "id": "273d9bd4858f430d8848015386ef7d6a"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    }
+  }
+}
